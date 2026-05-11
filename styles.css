@@ -1,0 +1,15 @@
+
+:root{--ink:#17384b;--muted:#5f6b75;--line:#d8e6ed;--soft:#eef7fb;--accent:#1f6f8b;--bg:#f6fafc;}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#1d2730;line-height:1.55}
+header{background:linear-gradient(135deg,#17384b,#1f6f8b);color:#fff;padding:34px 24px} header .wrap, main{max-width:980px;margin:0 auto} h1{font-size:32px;margin:0 0 8px} header p{margin:4px 0;color:#e8f6fa}
+main{background:#fff;margin-top:24px;margin-bottom:32px;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 10px 30px rgba(20,60,80,.08)}
+h2{color:var(--ink);font-size:24px;margin-top:30px;border-bottom:1px solid var(--line);padding-bottom:8px} h3{color:var(--accent);font-size:18px;margin-top:22px} p{margin:9px 0} em{color:var(--muted)}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}.card{display:block;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:var(--ink);box-shadow:0 4px 16px rgba(20,60,80,.05)}.card:hover{border-color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px} th,td{border:1px solid var(--line);padding:10px;vertical-align:top} th{background:var(--soft);color:var(--ink);text-align:left}.note{background:var(--soft);border-left:5px solid var(--accent);padding:14px;border-radius:10px;color:#284452}.footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:28px;padding-top:14px}
+
+
+.topnav{max-width:980px;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:10px;padding:0 4px}
+.topnav a{display:inline-block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;box-shadow:0 4px 14px rgba(20,60,80,.06)}
+.topnav a:hover{border-color:var(--accent);color:var(--accent)}
+.topnav a.active{background:var(--ink);border-color:var(--ink);color:#fff}
+@media (max-width:640px){.topnav{padding:0 16px}.topnav a{width:100%;text-align:center}main{margin-left:12px;margin-right:12px;padding:20px}h1{font-size:26px}}
